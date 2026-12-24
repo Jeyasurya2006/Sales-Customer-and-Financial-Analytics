@@ -1,0 +1,68 @@
+# Superstore EDA – Sales Analysis
+
+## Project Overview
+This project focuses on Exploratory Data Analysis (EDA) of Superstore retail sales data using Python. The objective is to identify sales trends, customer purchasing patterns, product performance, and business insights to support data-driven decision-making.
+
+## Objectives
+- Perform data cleaning and preprocessing.
+- Analyse customer purchase behaviour.
+- Identify monthly sales trends and seasonality.
+- Compare revenue across product categories.
+- Analyse the relationship between discounts and profitability.
+- Generate meaningful business insights.
+
+## Tools and Technologies
+- Python
+- Jupyter Notebook
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+## Key Performance Indicators
+- **Total Sales:** $2,297,200.86
+- **Total Profit:** $286,397.02
+- **Total Quantity Sold:** 37,873
+- **Profit Margin:** 12.47%
+
+## Key Business Insights
+1. Technology generated the highest sales revenue among the three product categories.
+2. Technology also contributed the highest overall profit.
+3. November 2018 recorded the highest monthly sales.
+4. The West region generated the highest sales and profit among the regions.
+5. Higher discount levels were associated with negative profitability in some discount groups.
+6. Furniture generated comparatively lower profit despite its significant sales contribution.
+
+## Project Workflow
+1. Data Loading
+2. Data Understanding
+3. Data Cleaning and Preprocessing
+4. Exploratory Data Analysis
+5. Data Visualization
+6. Business Insights and Conclusions
+
+## Repository Structure
+```text
+Superstore-EDA-Sales-Analysis/
+│
+├── Datheon_Superstore_Sales_Analysis.ipynb
+├── README.md
+├── requirements.txt
+└── reports/
+    └── Superstore_EDA_Task1_Results_Report.pdf
+```
+
+## How to Run
+1. Clone or download this repository.
+2. Install the required Python libraries:
+   `pip install -r requirements.txt`
+3. Open the Jupyter Notebook.
+4. Run the notebook cells sequentially.
+
+## Conclusion
+This EDA project demonstrates how Python-based data analysis can uncover valuable business insights from retail sales data. The findings can help businesses understand sales performance, improve discount strategies, and make better decisions.
+
+---
+**Project:** Superstore Retail Sales Analysis  
+**Domain:** Data Analytics  
+**Task:** Exploratory Data Analysis (EDA)
