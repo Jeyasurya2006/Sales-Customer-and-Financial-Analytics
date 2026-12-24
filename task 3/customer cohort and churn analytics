@@ -1,0 +1,86 @@
+# Customer Cohort & Churn Analytics
+
+## Project Overview
+This project focuses on analysing customer retention and churn behaviour using the IBM Telco Customer Churn dataset. The objective is to identify customer segments with high churn risk and understand the factors influencing customer retention.
+
+## Objectives
+- Calculate the overall customer churn rate.
+- Perform customer cohort analysis based on tenure.
+- Analyse churn across different contract types.
+- Identify the impact of payment methods on customer churn.
+- Evaluate monthly charges and customer retention patterns.
+- Identify high-risk customer segments.
+- Provide strategic recommendations to improve customer retention.
+
+## Tools & Technologies
+- Python
+- Pandas
+- Plotly
+- Microsoft Power BI Desktop
+- Microsoft Excel
+- Data Visualization
+- Exploratory Data Analysis (EDA)
+
+## Dataset
+**IBM Telco Customer Churn Dataset**
+
+The dataset contains customer information related to:
+- Customer demographics
+- Account information
+- Subscription details
+- Contract types
+- Payment methods
+- Monthly and total charges
+- Customer churn status
+
+## Analysis Performed
+
+### 1. Churn Rate Analysis
+Calculated the overall percentage of customers who discontinued their services.
+
+### 2. Customer Cohort Analysis
+Grouped customers into tenure-based cohorts, such as:
+- 0–12 months
+- 13–24 months
+- 25–36 months
+- 37–48 months
+- 49–60 months
+- 61–72 months
+
+### 3. Contract Analysis
+Compared customer churn across:
+- Month-to-Month contracts
+- One-Year contracts
+- Two-Year contracts
+
+### 4. Payment Method Analysis
+Evaluated customer churn patterns across different payment methods.
+
+### 5. High-Risk Customer Identification
+Analysed customer segments with potentially higher churn risk, including customers using Fiber Optic services without technical support.
+
+### 6. Retention Analysis
+Developed cohort retention analysis to understand how customer retention changes over time.
+
+## Key Deliverables
+- Customer Cohort Retention Matrix
+- Customer Churn Analysis
+- Churn Visualization Dashboard
+- Customer Retention Insights
+- Strategic Retention Recommendations
+
+## Business Recommendations
+- Improve customer engagement during the initial subscription period.
+- Encourage customers to choose long-term subscription plans.
+- Provide better technical support to customers.
+- Review pricing and monthly charge structures.
+- Develop targeted retention strategies for high-risk customer segments.
+
+## Conclusion
+This project demonstrates how customer data analytics can help businesses understand churn behaviour, identify customer retention patterns, and develop effective strategies to reduce customer loss.
+
+---
+
+**Project:** Customer Cohort & Churn Analytics  
+**Domain:** Data Analytics  
+**Dataset:** IBM Telco Customer Churn
