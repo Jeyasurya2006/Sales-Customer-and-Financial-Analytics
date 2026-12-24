@@ -1,0 +1,52 @@
+# Interactive Power BI Executive Sales & Profit Dashboard
+
+## Project Overview
+This project focuses on developing an interactive, multi-page business intelligence dashboard using Microsoft Power BI Desktop. The dashboard transforms raw Superstore sales data into meaningful business insights.
+
+## Objectives
+- Analyse overall sales and profit performance.
+- Monitor important business KPIs.
+- Evaluate regional sales performance.
+- Identify profitable product categories and sub-categories.
+- Analyse monthly sales trends and year-over-year growth.
+- Understand the impact of discounts on profitability.
+
+## Tools & Technologies
+- Microsoft Power BI Desktop
+- Power Query
+- DAX
+- Data Modelling
+- Data Visualization
+
+## Key Features
+1. Executive KPI Cards
+2. Monthly Sales Trend Analysis
+3. Year-over-Year Sales Growth
+4. Regional Performance Analysis
+5. Category and Sub-category Treemap
+6. Dynamic Date and Region Slicers
+7. Product Profitability Analysis
+
+## Data Modelling
+The project uses a Star Schema approach with:
+- Fact Orders
+- Dim Customer
+- Dim Product
+- Dim Date
+
+## DAX Measures
+- Total Sales
+- Total Profit
+- Profit Margin %
+- Total Orders
+- YoY Sales Growth %
+
+## Expected Deliverables
+- Interactive Power BI Dashboard (.pbix)
+- Exported Executive Dashboard Report (PDF)
+
+## Conclusion
+This dashboard helps understand business performance through interactive visualizations and data-driven insights, supporting better sales and profitability decisions.
+
+**Domain:** Data Analytics & Business Intelligence  
+**Project:** Executive Sales & Profit Dashboard
