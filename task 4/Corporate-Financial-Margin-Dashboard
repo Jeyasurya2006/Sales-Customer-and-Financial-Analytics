@@ -1,0 +1,86 @@
+# Corporate Financial & Margin Performance Dashboard
+
+## Project Overview
+This project focuses on developing an interactive financial performance dashboard using Microsoft Power BI. It analyses corporate revenue, discounts, cost of goods sold (COGS), profit, and operating margins across different business segments.
+
+The dashboard helps understand financial performance and supports data-driven business decisions.
+
+## Objectives
+- Analyse overall corporate financial performance.
+- Compare actual sales against budget targets.
+- Calculate gross profit and profit margins.
+- Analyse discounts and manufacturing expenses.
+- Evaluate financial performance across geographic segments.
+- Identify revenue and profitability trends.
+- Perform financial variance analysis.
+
+## Tools & Technologies
+- Microsoft Power BI Desktop
+- DAX
+- Power Query
+- Financial Modelling
+- Data Visualization
+
+## Dataset
+**Microsoft Financial Sample Dataset**
+
+The dataset contains:
+- Product information
+- Sales and profit
+- Discounts
+- Manufacturing price
+- Sale price
+- Country and segment
+- Date information
+
+## Analysis Performed
+
+### 1. Financial KPI Analysis
+Created financial performance measures to monitor revenue, profit, and margins.
+
+### 2. Revenue Analysis
+Analysed gross sales, discounts, and net sales.
+
+### 3. Cost Analysis
+Evaluated Cost of Goods Sold (COGS) and manufacturing expenses.
+
+### 4. Profitability Analysis
+Calculated gross profit percentage, COGS ratio, and segment margins.
+
+### 5. Variance Analysis
+Compared actual financial performance against budget targets.
+
+### 6. Scenario Analysis
+Used interactive forecasting and scenario modelling to explore potential financial outcomes.
+
+## Key DAX Measures
+- Gross Sales
+- Net Sales
+- Total Profit
+- Gross Profit %
+- COGS Ratio
+- Segment Margin
+- Sales Variance
+
+## Key Deliverables
+- Interactive Financial KPI Dashboard (.pbix)
+- Financial Performance Analysis
+- Revenue and Cost Analysis
+- Variance Analysis
+- Dynamic Scenario Modelling
+
+## Business Recommendations
+- Monitor discount strategies to improve profitability.
+- Control manufacturing and operational expenses.
+- Identify high-performing business segments.
+- Improve financial planning through variance analysis.
+- Use scenario modelling to support future business decisions.
+
+## Conclusion
+This project demonstrates how Power BI and financial modelling can transform financial data into meaningful business insights. The dashboard supports financial monitoring, profitability analysis, and strategic decision-making.
+
+---
+
+**Project:** Corporate Financial & Margin Performance Dashboard  
+**Domain:** Data Analytics & Business Intelligence  
+**Dataset:** Microsoft Financial Samples
